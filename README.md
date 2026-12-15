@@ -1,8 +1,8 @@
 # Programming for Web Development – I Laboratory
 
 - **Course:** Programming for Web Development – I Laboratory  
-- **Student:** Nilay Raj  
-- **Repository:** https://github.com/NilayOverp94/Web_Dev_Lab  
+- **Student:** Naman Gupta  
+- **Repository:** https://github.com/namangupta-prog/Web_Dev_Lab  
 
 ---
 
